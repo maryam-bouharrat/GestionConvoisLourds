@@ -1,0 +1,146 @@
+/* TMEvalidatedemands.css */
+.dashboard-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #f8f9fa; /* Couleur de fond claire */
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.content-header {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #333; /* Couleur des titres */
+  text-align: center;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.styled-table th, .styled-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.styled-table thead {
+  background-color: #007bff; /* Couleur d'arrière-plan des en-têtes */
+  color: #fff; /* Couleur du texte des en-têtes */
+}
+
+.styled-table tbody tr {
+  border-bottom: 1px solid #dddddd;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+  background-color: #f2f2f2; /* Lignes alternées */
+}
+
+.styled-table tbody tr:hover {
+  background-color: #e2e6ea; /* Couleur au survol */
+}
+
+.action-button {
+  background-color: #28a745; /* Couleur de fond du bouton */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background-color: #218838; /* Couleur au survol du bouton */
+}
+
+.no-data {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-modal {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h2 {
+  margin: 0 0 20px;
+}
+
+.modal-buttons {
+  text-align: right;
+}
+
+.modal-close-button {
+  background-color: #dc3545; /* Couleur du bouton de fermeture */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-close-button:hover {
+  background-color: #c82333; /* Couleur au survol du bouton de fermeture */
+}
+
+.map-section {
+  height: 400px; /* Hauteur fixe pour la carte */
+  margin: 20px 0;
+}
+.sticker {
+  display: inline-block;
+  background-color: #28a745; /* Couleur de fond du sticker */
+  color: white; /* Couleur du texte du sticker */
+  padding: 5px 10px; /* Espacement autour du texte */
+  border-radius: 20px; /* Bords arrondis pour le sticker */
+  font-size: 1rem; /* Taille de la police */
+  margin-right: 10px; /* Espace entre le sticker et le titre */
+  animation: pulse 1s infinite; /* Animation du sticker */
+}
+
+/* Animation de pulsation */
+@keyframes pulse {
+  0% {
+      transform: scale(1);
+  }
+  50% {
+      transform: scale(1.1); /* Élargissement du sticker */
+  }
+  100% {
+      transform: scale(1); /* Retour à la taille normale */
+  }
+}
+.sticker {
+  display: inline-block; /* S'assurer que le sticker est en ligne */
+  background-color: #28a745; /* Couleur de fond du sticker */
+  color: white; /* Couleur du texte du sticker */
+  padding: 5px 10px; /* Espacement autour du texte */
+  border-radius: 20px; /* Bords arrondis pour le sticker */
+  font-size: 1rem; /* Taille de la police */
+  margin-left: 10px; /* Espace entre le titre et le sticker */
+}
+
+.spacer {
+  height: 20px; /* Hauteur de l'espace vide */
+}

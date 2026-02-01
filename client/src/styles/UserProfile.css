@@ -1,0 +1,22 @@
+/* UserProfile.css */
+
+.user-profile {
+    text-align: center;
+    padding: 20px;
+    background-color: #343a40;
+    color: #fff;
+    height: 100%;
+}
+
+.user-profile img {
+    margin-bottom: 20px;
+}
+
+.user-profile h5 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.user-profile p {
+    margin-bottom: 15px;
+}

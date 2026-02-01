@@ -1,0 +1,19 @@
+.tme-sidebar {
+    width: 250px;
+    background-color: #f8f9fa;
+    height: 100vh;
+    padding-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.tme-sidebar .nav-link {
+    color: #000;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.tme-sidebar .nav-link:hover {
+    background-color: #ddd;
+}

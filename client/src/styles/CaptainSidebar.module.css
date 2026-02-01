@@ -1,0 +1,87 @@
+.sidebar {
+    background-color: #ffffff;
+    padding: 20px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.user-profile {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.user-profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.user-profile h5 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.user-profile p {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+/* Style pour le menu de la sidebar */
+.sidebar-sticky {
+    flex-grow: 1;
+}
+
+.nav-link {
+    position: relative; /* Important pour que le badge soit positionné par rapport à l'icône */
+    text-decoration: none;
+    color: #007bff;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: #f8f9fc;
+}
+
+/* Style pour le badge de notification */
+.badge-notification {
+    position: absolute;
+    top: 0px;  /* Ajustement de la position */
+    right: 5px;  /* Ajustement de la position */
+    background-color: red;  /* Couleur de fond rouge */
+    color: white;  /* Couleur du texte */
+    border-radius: 50%;  /* Cercle parfait */
+    padding: 4px 8px;  /* Taille du badge */
+    font-size: 12px;  /* Taille de la police pour le numéro */
+    font-weight: bold;  /* Texte en gras */
+    border: 2px solid white;  /* Bordure blanche pour la clarté */
+    display: inline-block;
+}
+
+/* Style spécifique pour chaque élément du menu */
+.nav-item {
+    margin-bottom: 15px;
+}
+
+/* Bouton de déconnexion */
+.nav-link .logout-button {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.nav-link .logout-button:hover {
+    background-color: #c82333;
+}

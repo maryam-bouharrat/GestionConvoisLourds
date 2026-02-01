@@ -1,0 +1,83 @@
+.file-input {
+    display: block;
+    visibility: visible;
+    margin-top: 10px;
+}
+/* Modal title custom styles */
+.modal-title-custom {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Custom styles for labels */
+.label-custom {
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Custom styles for text inputs */
+.input-custom {
+    font-size: 14px;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Custom styles for file input */
+.file-input-custom {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    background-color: #f0f8ff;
+    color: #007bff;
+}
+
+/* Info text style */
+.info-text {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* Confirmation text style */
+.confirmation-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Custom styles for buttons */
+.cancel-button {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.confirm-button {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+/* Hover effects for buttons */
+.cancel-button:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+.confirm-button:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}

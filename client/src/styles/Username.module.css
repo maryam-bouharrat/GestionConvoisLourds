@@ -1,0 +1,43 @@
+
+
+.glass {
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px #4747470b;
+    backdrop-filter: blur(7.1px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+}
+
+.profile_img {
+    width: 120px; /* Taille de l'avatar */
+    height: 120px;
+    border-radius: 50%; /* Avatar rond */
+    border: 3px solid #f0f0f0; /* Bordure de l'avatar */
+}
+
+.textbox {
+    width: 100%; /* Prend toute la largeur */
+    padding: 15px; /* Espace à l'intérieur du champ */
+    font-size: 20px; /* Taille de police */
+    border: 1px solid #ccc; /* Bordure standard */
+    border-radius: 10px; /* Coins arrondis */
+    transition: border 0.3s ease; /* Transition de la bordure */
+}
+
+.textbox:focus {
+    border: 2px solid #0c0c0c; /* Bordure colorée au focus */
+    outline: none; /* Supprime l'outline par défaut */
+}
+
+.btn {
+    width: 100%; /* Prend toute la largeur */
+    padding: 15px; /* Espace à l'intérieur du bouton */
+    font-size: 20px; /* Taille de police du bouton */
+    border: none; /* Supprime la bordure par défaut */
+    cursor: pointer; /* Pointeur au survol */
+}
+
+.btn:hover {
+    background-color: #3b82f6; /* Couleur au survol */
+}

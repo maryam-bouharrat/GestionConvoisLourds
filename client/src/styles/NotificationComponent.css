@@ -1,0 +1,105 @@
+/* Conteneur de notification */
+.notification-container {
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+    position: relative; /* Assurez-vous que c'est "relative" */
+    background-color: rgba(255, 255, 255, 0.9); /* Fond blanc transparent */
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    z-index: 2;
+    left: 20%; /* Déplacez vers la droite si nécessaire */
+    transform: translate(-30%, 0);
+}
+
+/* Image de fond */
+.notification-page-background {
+    background-image: url('../assets/bg2.png'); /* L'image de fond */
+    background-size: cover; /* Couvre tout l'écran */
+    background-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/* Conteneur de la page */
+.notification-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative;
+    z-index: 2;
+}
+
+/* Liste des notifications avec scroller */
+.notification-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 400px; /* Hauteur maximale pour la liste des notifications */
+    overflow-y: auto; /* Activer le défilement vertical */
+}
+
+/* Apparence des notifications */
+.notification {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: background-color 0.3s;
+}
+
+/* Notifications lues */
+.notification.read {
+    background-color: #e0e0e0;
+    color: #7d7d7d;
+}
+
+/* Boutons "LU" et "MARQUER COMME LU" */
+.mark-read-btn, .lu-btn {
+    background-color: #007bff;
+    border: none;
+    color: white;
+    padding: 5px 10px; /* Taille réduite des boutons */
+    font-size: 12px; /* Taille de police réduite */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 80px; /* Réduire la largeur */
+}
+
+/* Bouton "LU" en gris */
+.lu-btn {
+    background-color: #6c757d; /* Gris pour le bouton "LU" */
+    cursor: default; /* Le curseur par défaut car le bouton est inactif */
+}
+
+/* Animation de la cloche */
+.bell-icon {
+    margin-right: 10px;
+    color: #ffc107; /* Jaune pour la cloche */
+    font-size: 30px;
+    animation: bell-animation 1s infinite; /* Animation de la cloche */
+}
+
+@keyframes bell-animation {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(15deg); }
+    50% { transform: rotate(-15deg); }
+    75% { transform: rotate(10deg); }
+    100% { transform: rotate(0); }
+}
+.no-notifications {
+    font-size: 18px;
+    color: #555;
+    text-align: center;
+    margin-top: 20px;
+}

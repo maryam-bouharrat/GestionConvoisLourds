@@ -1,0 +1,140 @@
+/* Form Container */
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f7f8fa, #e3edf7); /* Subtle background gradient */
+  padding: 30px;
+  overflow-y: auto;
+}
+.fileInput {
+  display: block !important;
+}
+
+/* Form Wrapper */
+.formWrapper {
+  background-color: #fff;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1); /* Soft shadow for a floating effect */
+  width: 100%;
+  max-width: 900px; /* Max width to avoid stretching on larger screens */
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Title */
+.formTitle {
+  text-align: center;
+  font-size: 2.4 rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #007bff; /* Accent underline */
+  padding-bottom: 10px;
+}
+
+/* Section Title */
+.sectionTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #5533c4;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ddd;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Form Group */
+.formGroup {
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* File Input */
+.fileInput {
+  border: 2px dashed #ccc;
+  padding: 12px;
+  text-align: center;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.fileInput:hover {
+  background: #f1f1f1;
+  border-color: #007bff;
+}
+
+/* Button */
+button {
+  display: inline-block;
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+  .formWrapper {
+    padding: 30px;
+    max-width: 100%;
+  }
+
+  .formTitle {
+    font-size: 2rem;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
+  }
+
+  button {
+    font-size: 1rem;
+  }
+}

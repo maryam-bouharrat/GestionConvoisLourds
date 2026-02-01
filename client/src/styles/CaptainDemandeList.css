@@ -1,0 +1,109 @@
+/* CaptainDemandeList.css */
+.demande-list {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #dbe1f5;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.titre-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titre-container h2 {
+    font-size: 1.6rem; /* Taille du texte */
+    color: #333; /* Couleur du texte */
+    margin-bottom: 10px; /* Espace en bas */
+    font-weight: bold; /* Afficher le titre en gras */
+}
+
+.demande-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.demande-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.left-section {
+    flex: 1;
+}
+
+.left-section h3 {
+    font-size: 1.3rem;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.right-section {
+    display: flex;
+    gap: 10px; /* Espacement entre les boutons */
+}
+
+.details-history-btn, .validate-btn, .reject-btn {
+    padding: 8px 12px; /* Réduire l'espacement pour diminuer la taille */
+    border: none;
+    border-radius: 11px; /* Bords légèrement moins arrondis */
+    color: white;
+    font-weight: bold; /* Gardez le texte en gras */
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.details-history-btn {
+    background-color: #17a2b8; /* Couleur pour le bouton Détails */
+    font-size: 0.8rem;
+}
+
+.details-history-btn:hover {
+    background-color: #138496; /* Couleur au survol */
+    transform: translateY(-2px); /* Légère élévation au survol */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Ombre plus marquée au survol */
+}
+
+.validate-btn {
+    background: linear-gradient(90deg, #28a745, #218838); /* Dégradé pour le bouton Valider */
+    font-size: 0.8rem;
+
+}
+
+.validate-btn:hover {
+    background: linear-gradient(90deg, #218838, #1e7e34); /* Couleur au survol avec dégradé */
+    transform: translateY(-2px); /* Légère élévation au survol */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Ombre plus marquée au survol */
+}
+
+.reject-btn {
+    background: linear-gradient(90deg, #dc3545, #c82333); /* Dégradé pour le bouton Refuser */
+    font-size: 0.8rem;
+
+}
+
+.reject-btn:hover {
+    background: linear-gradient(90deg, #c82333, #b02a37); /* Couleur au survol avec dégradé */
+    transform: translateY(-2px); /* Légère élévation au survol */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Ombre plus marquée au survol */
+}
+
+.btn-disabled {
+    background-color: #e0e0e0; /* Couleur pour bouton désactivé */
+    cursor: not-allowed;
+    opacity: 0.7; /* Moins opaque pour indiquer désactivation */
+}
+.rejected-message {
+    color: red; /* Couleur du texte */
+    margin-top: 5px; /* Espacement au-dessus du message */
+    font-size: 14px; /* Taille de la police */
+}

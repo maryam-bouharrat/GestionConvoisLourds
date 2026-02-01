@@ -1,0 +1,168 @@
+.tmeProfileContainer {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.profileHeader {
+    position: relative;
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(180deg, #1360a4, #141515);
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    margin-bottom: 40px;
+}
+
+.profileImg {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.profileImg:hover {
+    transform: scale(1.05);
+}
+
+.modifyIcon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 5px;
+    border-radius: 50%;
+    color: white;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.profileTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.profileSubtitle {
+    font-size: 1.1rem;
+    color: #888;
+}
+
+.profileForm label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.profileForm input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+}
+
+.profileForm input:focus {
+    border-color: #ff7e5f;
+    outline: none;
+}
+
+.updateBtn {
+    background-color: #0b601f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.updateBtn:hover {
+    background-color: #8ffe7b;
+}
+
+.profile-content {
+    position: relative;
+}
+/* Limit the enlarged photo size */
+.modal {
+    max-width: 500px;
+    max-height: 500px;
+    margin: auto;
+    position: relative;
+}
+
+.enlargedProfileImg {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.closeModalBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff7e5f;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.profileImgContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #ff7e5f;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Upload new image button */
+.chooseImageBtn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.chooseImageBtn:hover {
+    background-color: #45a049;
+}
+.lightGrayText {
+    color: #ffffff; /* Light gray color */
+    font-size: 16px; /* Optional: Adjust the font size if needed */
+    font-weight: 500; /* Optional: Adjust the font weight for readability */
+}

@@ -1,0 +1,62 @@
+/* Unique modal dialog */
+.itinerary-modal-dialog {
+    max-width: 150vw !important;
+    max-height: 160vh !important;
+    width: 80vw !important;
+    height:200vh !important;
+}
+
+.itinerary-modal-dialog .modal-content {
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.itinerary-modal-dialog .modal-body {
+    overflow-y: auto;
+}
+
+/* Form container for itinerary */
+
+/* Map container for itinerary */
+.itinerary-map-container {
+    flex: 1;
+    max-width: 100%; /* Garde la carte à 50% de la largeur du modal */
+    height: 80vh; /* Augmentation de la hauteur de la carte */
+    position: relative;
+}
+
+/* Reset button for itinerary map */
+.itinerary-reset-button {
+    position: absolute;
+    top: 0px;
+    right: 20px;
+    padding: 1px 2px;
+    font-size: 0.875rem;
+    border-radius: 4px;
+    background-color: #3e444a;
+    color: #fff;
+    width:150px;
+
+}
+
+.custom-modal-dialog {
+    max-width: 90vw important!; /* Adjust width for the modal */
+    height: 80vh !important;
+}
+
+.custom-modal-dialog .modal-content {
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.custom-modal-dialog .modal-body {
+    flex: 1;
+    display: flex;
+    overflow-y: auto;
+}
+
+.modal-footer-styled {
+    display: flex;
+    justify-content: space-between;
+}

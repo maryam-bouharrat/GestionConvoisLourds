@@ -1,0 +1,214 @@
+/* Container for the entire dashboard */
+.dashboard-container {
+    display: flex;
+    background-color: #ffffff;
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+/* Main content section */
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+/* Header section */
+.header {
+    text-align: left;
+    margin-bottom: 30px;
+    color: #1a395c;
+}
+
+.header h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #234e7b;
+}
+
+/* Flexbox layout for table and map */
+.content-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Table container */
+.table-container {
+    width: 60%; /* Increase table width */
+    max-height: 500px; /* Set max height to show more rows */
+    overflow-y: auto; /* Allow scrolling for table if it overflows */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Custom table styling */
+.custom-table {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.custom-table th {
+    background-color: #284d74;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+}
+
+.custom-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #f1f1f1;
+    color: #333;
+}
+
+.custom-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.custom-table tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.selected {
+    background-color: #376b7d !important;
+}
+
+/* Sticker button styles */
+.sticker-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.sticker-btn:hover {
+    opacity: 0.9;
+}
+
+.sticker-btn.modifier {
+    background-color: #ffc107; /* Yellow Sticker */
+    color: #fff;
+}
+
+.sticker-btn.supprimer {
+    background-color: #dc3545; /* Red Sticker */
+    color: #fff;
+}
+
+/* Map container with responsive adjustments */
+.map-container {
+    width: 40%;
+    height: 500px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.map-container img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Add button */
+.add-itinerary-btn {
+    background-color: #28a745;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    letter-spacing: 0.05rem;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.add-itinerary-btn:hover {
+    background-color: #218838;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .content-row {
+        flex-direction: column;
+    }
+
+    .table-container,
+    .map-container {
+        width: 100%;
+    }
+
+    .map-container {
+        height: 300px;
+    }
+
+    .add-itinerary-btn {
+        width: 100%;
+        margin-top: 15px;
+    }
+}
+/* Table container with a max-height to allow scrolling */
+.table-container {
+    width: 60%; /* Adjust the width as needed */
+    max-height: 400px; /* Set max height for the table */
+    overflow-y: auto; /* Enable vertical scroll */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #ddd; /* Border to make it clearer */
+}
+
+/* Custom table styling */
+.custom-table {
+    background-color: #ffffff;
+    width: 100%;
+    border-collapse: collapse; /* Ensures table borders collapse into a single border */
+}
+
+.custom-table th {
+    background-color: #284d74;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+}
+
+.custom-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #f1f1f1;
+    color: #333;
+}
+
+.custom-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.custom-table tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.selected {
+    background-color: #376b7d !important;
+}

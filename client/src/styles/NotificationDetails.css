@@ -1,0 +1,268 @@
+/* Conteneur avec l'image de fond spécifique */
+.notification-details-bg {
+    background-image: url('../assets/bg2.png'); /* L'image de fond */
+    background-size: cover; /* Couvre tout l'écran */
+    background-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0; /* Ajout de padding pour éviter de coller en haut et en bas */
+}
+
+.notification-details-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3); /* Dark overlay */
+}
+
+/* Conteneur principal */
+/* Sticky header */
+.sticky-header {
+    position: sticky;
+    top: 30px;;
+    background-color: rgba(255, 255, 255, 0.9); /* Ajout d'un fond léger */
+    z-index: 8; /* Pour rester au-dessus du contenu */
+    padding: 15px; /* Ajout de padding pour améliorer l'espace autour */
+    border-radius: 15px;
+}
+
+/* Conteneur principal */
+.notification-details-container {
+
+
+
+
+    
+    background-color: rgba(255, 255, 255, 0.85); /* Couleur de fond */
+    padding: 12px; /* Espacement intérieur */
+    border-radius: 60px; /* Coins arrondis */
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1); /* Ombre du conteneur */
+    width: 100%; /* Largeur du conteneur */
+    max-width: 1000px; /* Largeur maximale */
+    position: relative; /* Position relative pour le z-index */
+    z-index: 1; /* Doit être inférieur à celui du sticky header */
+    margin: 25px 15px; /* Espace en haut et en bas du conteneur */
+    overflow-y: hidden; /* Supprime le défilement vertical */
+    max-height: 120vh; /* Limite la hauteur du conteneur pour garder le contenu visible */
+    left: 9%; /* Positionnement du conteneur */
+}
+
+
+
+/* Design du titre */
+.sticky-header h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Date dans le coin supérieur droit */
+.notification-date {
+    font-size: 14px;
+    color: #888;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Contenu de la notification */
+.notification-content p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom:5px;
+    padding-left: 15px;
+}
+
+
+
+/* Section de réponse */
+.reply-section {
+
+
+    background: rgba(33, 79, 170, 0.55);
+    padding: 40px;
+    border-radius: 10px;
+    margin-top: 40px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    max-height: 400px; /* Limiter la hauteur de la section réponse */
+    overflow-y: auto; /* Ajoute un défilement si nécessaire */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+ 
+}
+
+/* Titre de la section réponse */
+.reply-section h3 {
+color: #f0f0f0;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom:20px;
+    padding-top: 1px;
+}
+
+/* Champs du formulaire */
+.reply-section input,
+.reply-section textarea {
+    width: 100%;
+    padding: 10px; /* Plus de padding pour une meilleure lisibilité */
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px; /* Augmenter l'espacement entre les entrées */
+}
+
+/* Bouton de téléchargement de fichier */
+.upload-btn {
+    background-color: #ffffff;
+    color: white;
+    padding: 12px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.upload-btn:hover {
+    background-color: #d1d8dd;
+}
+
+.file-name {
+    font-size: 14px;
+    color: #ffffff;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Bouton de soumission */
+.reply-section button {
+    background-color: #0e2f38;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px; /* Des coins plus doux */
+  
+    transition: all 0.3s ease;
+}
+
+.reply-section button:hover {
+    background-color: #b3c6da;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25); /* Effet de survol plus prononcé */
+}
+
+/* Personnalisation de la scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #313fd5;
+    border-radius: 10px;
+    border: 3px solid #f0f0f0;
+}
+
+.conversation-section {
+    margin-top:10px;
+    background-color: #6c6969; /* Couleur de fond pour la section de conversation */
+    padding: 20px; /* Ajout de padding pour le contenu */
+    border-radius: 10px; /* Coins arrondis */
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li.message-sent {
+    background-color: #aebdd1;
+    border: 1px solid #728692;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+}
+
+
+li.message-received {
+    background-color: #dadde6;
+    border: 1px solid #729182;
+    border-radius: 10px;
+    padding: 5px;
+    margin-bottom: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    font-size: 14px;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.message-date {
+    font-size: 0.9em;
+    color: #6c757d;
+}
+
+.message-body {
+    margin-top: 10px;
+}
+
+/* Texte des messages */
+.comment-message {
+    background-color: #343a3d; /* Couleur de fond pour le commentaire */
+    padding: 10px; /* Ajout de padding pour le message */
+    border-radius: 5px; /* Coins arrondis */
+}
+
+/* Espacement entre les sections de la conversation */
+.message-body p {
+    margin-bottom: 5px;
+}
+
+/* Style pour les liens PDF */
+a {
+    color: #1890ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* Nouveau conteneur pour le contenu défilant */
+.scrollable-content {
+    margin-top: 30px; /* Crée un espace au-dessus de la zone de défilement */
+    max-height: calc(95vh - 80px); /* Ajustez selon la taille de l'en-tête sticky */
+    overflow-y: auto; /* Permet le défilement vertical */
+}
+
+/* Vous pouvez ajuster le padding et le margin pour un meilleur espacement */
+.notification-content {
+    padding: 1px;
+}
+
+/* Autres styles pour le contenu */
+.conversation-section {
+    background: rgba(33, 79, 170, 0.55);  
+    padding: 10px; /* Ajoute du padding */
+    border-radius: 8px; /* Coins arrondis */
+}
+.conversation-section h3 {
+    font-size: 20px; /* Taille de la police pour le titre de la section */
+    font-weight: bold; /* Met le titre en gras */
+    margin-bottom: 20px; /* Espace en bas du titre */
+    margin-top: 20px;
+    color: white;
+}
